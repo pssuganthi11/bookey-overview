@@ -34,3 +34,18 @@ Sample books are simply copyright free books which is globally accepted to read,
 * user can read and write posts about the books what they are reading
 * Posting pictures about what their companions while reading a book
 * Can like and dislike the posts which is mostly liked posts can attract the books what they are reading
+
+### Features
+
+* Book clubs - user can make a club and add a party member to read that particular book and attain read streaks
+* Genre clubs - users all can make a group and tell a story about the book related to genre
+
+## Admin dashboard
+
+* Admin can add a book and can make changes in user posts
+* Admin can view the analytics of how many users registered and how many percentage of users reading certain books
+
+## user dashboard
+
+* Users can make a post and read another users dashboard about what they read and recommended books
+* Users can track their books what they read and make it track record
