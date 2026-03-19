@@ -1,4 +1,4 @@
-# bookey
+# Bookey
   A book platform which is showing all kind of books are seperated by genre
 
 ### User types
